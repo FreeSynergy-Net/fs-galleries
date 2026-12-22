@@ -1,0 +1,17 @@
+# Checklist fs-galleries
+
+The program is a description over `fs-module-picture` (rule 12): no code here, ever. Slice G1 = the 2D gallery (tiles), read only.
+
+- [x] 2026-12-22 Run G1 with `fs-starter --description . --sample-data --picture FILE.png` and look at it (done: opens, a gallery of tiles with the host's generated sample rows; `navigation = "single"`, not `none`)
+- [ ] The module picture declares the forms `rows` and `single-record` only; the block `tile-grid` takes the form `tiles@^1.1.0`: the module (or the host's shelf) must offer `tiles` for the kind Picture (owner: module picture, card at fs-module-picture)
+- [ ] Sample data: the module picture ships its sample works as data (`picture.sample`); the host's shelf serves them (host 0.3.0, C5); then drop the `[sample]` seed here
+- [ ] Until the files adapter / the host's `content()` path exists, works show without their image: say so on the page (empty-state text), never a placeholder drawn as if it were the image
+- [ ] Open one picture large (the block `lightbox`, or a single-picture block `picture-view`: components, owner C14); the tile `activate` then opens it
+- [ ] 3D: the viewer COMES FROM BEVY, wrapped as a component with extension points, never forked (CLAUDE.md 10); watch the wgpu line of Bevy against our Blinc UI; decide the component first, then a second frontend of this program for 3D and other kinds (user decision 21.12.2026)
+- [ ] Other kinds beside pictures (drawings, textures, models): the module of each kind declares its `tiles` form; this program lists what the catalog offers
+- [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there; add the `[contract]` and `[ci]` blocks of scaffold.toml and the windows check job once the capability key exists
+- [ ] The `[[message]]` rows at the end of the forms file copy texts/*.mf2 so the window shows words, not keys; delete them when the host reads the text objects of `texts/` (owner: forms)
+- [ ] The program opens as the command `fs-galleries` (the starter starts `fs-forms-run` with this blueprint)
+- [ ] The program icon goes into the icon set by freedesktop name, never into this repo
+
+Prepared with the help of an AI assistant (Claude).

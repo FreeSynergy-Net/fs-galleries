@@ -1,0 +1,102 @@
+# forms description of the frontend "galleries-tiles": the pictures of the module picture as a gallery of tiles (2D).
+# IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 23.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-paint/forms/P1-gallery.toml.
+# Commands are the keys of the module picture. Words are text objects in texts/ (en, de). Icon names never as files.
+# UNVERIFIED against the real host (run with `fs-starter --description . --sample-data --picture FILE.png`): the form `tiles` is not declared by the module picture yet (it declares rows and single-record): card in CHECKLIST.md.
+schema = 4
+kind = "frontend"
+id = "galleries-tiles"
+extends = "net.freesynergy.Galleries"
+exec = "fs-forms-run"
+title = "galleries-title"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "picture@>=0.0.1, <0.3.0"
+
+# Source 1: the pictures as tiles (one tile per picture: name, facts).
+[[source]]
+elem = "source:1"
+n = 1
+contract = "picture@>=0.0.1, <0.3.0"
+type = "Picture"
+scope = "rows"
+
+[[menu]]
+elem = "menu:0"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:9"
+kind = "standard-help"
+
+[[page]]
+elem = "page:pictures"
+page = "pictures"
+frame = "workbench"
+navigation = "single"
+
+[[page.place]]
+elem = "block:pictures/main"
+at = "main"
+block = "tile-grid"
+source = 1
+
+[[page.place]]
+elem = "block:pictures/empty"
+at = "empty"
+block = "empty-state"
+title = "galleries-empty-title"
+text = "galleries-empty-text"
+
+[[page.place]]
+elem = "block:pictures/partial"
+at = "partial"
+block = "partial-notice"
+
+[[view]]
+elem = "view:pictures"
+view = "gallery"
+
+# Sample data: the sample works of the module picture, defined ONCE there; this window only points to it.
+[sample]
+seed = 46
+anchor = { month = "2026-12", zone = "Europe/Berlin" }
+
+# Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card). The text of each key stays defined in texts/; these rows copy it and end with that reader.
+
+[[message]]
+elem = "message:galleries-title/de"
+key = "galleries-title"
+lang = "de"
+text = "FreeSynergy Galerien"
+
+[[message]]
+elem = "message:galleries-title/en"
+key = "galleries-title"
+lang = "en"
+text = "FreeSynergy Galleries"
+
+[[message]]
+elem = "message:galleries-empty-title/de"
+key = "galleries-empty-title"
+lang = "de"
+text = "Noch keine Bilder"
+
+[[message]]
+elem = "message:galleries-empty-title/en"
+key = "galleries-empty-title"
+lang = "en"
+text = "No pictures yet"
+
+[[message]]
+elem = "message:galleries-empty-text/de"
+key = "galleries-empty-text"
+lang = "de"
+text = "Ein Bild, das du machst oder bekommst, erscheint hier."
+
+[[message]]
+elem = "message:galleries-empty-text/en"
+key = "galleries-empty-text"
+lang = "en"
+text = "A picture you make or receive shows up here."

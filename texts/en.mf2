@@ -1,0 +1,5 @@
+# Words of the galleries program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+# No icon files here; icon names (freedesktop) are added with the first command that needs one.
+galleries-title = FreeSynergy Galleries
+galleries-empty-title = No pictures yet
+galleries-empty-text = A picture you make or receive shows up here.
