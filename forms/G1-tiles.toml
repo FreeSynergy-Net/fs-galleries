@@ -12,13 +12,13 @@ style = "default"
 
 [[requires]]
 elem = "requires:1"
-contract = "picture@>=0.0.1, <0.3.0"
+contract = "picture@>=0.1.0, <0.3.0"
 
 # Source 1: the pictures as tiles (one tile per picture: name, facts).
 [[source]]
 elem = "source:1"
 n = 1
-contract = "picture@>=0.0.1, <0.3.0"
+contract = "picture@>=0.1.0, <0.3.0"
 type = "Picture"
 scope = "rows"
 
