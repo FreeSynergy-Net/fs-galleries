@@ -20,7 +20,7 @@ id = "0x7878a5709d57f588"
 provides = []
 
 [ci]
-release = "7c8d7706bd8bc5cdbc2d47cfa91c2b1fb4bf8153"
+release = "f99a18f2cb76db63a0200550325eec78e5c50c63"
 
 # The pictures: module picture (repo fs-module-picture, on main since 22.12.2026 as a sheet beside the old crates). Slice G1 reads the list only.
 # Sample data: the module ships a sample set as data (`picture.sample`); defined once there, never copied here.
