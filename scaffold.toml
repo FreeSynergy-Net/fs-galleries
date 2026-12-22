@@ -1,0 +1,39 @@
+# Blueprint of fs-galleries (schema 2). Description-only package (rule 12: a program holds descriptions only).
+# Slice G1 (23.12.2026): the 2D gallery: the pictures of the module picture as tiles. NO 3D viewer yet (it comes from Bevy, wrapped and never forked, as a component; card),
+# no editing, no files: the pictures and their bytes are the module's and the host's (the content), never this program's.
+schema = 2
+
+[program]
+name = "galleries"
+version = "0.0.1"
+skeleton = "0.1.0"
+capability = "picture"
+categories = ["Graphics", "Photography"]
+starter_min = "0.14.0"
+summary = { en = "Galleries", de = "Galerien" }
+description = { en = "Look at your pictures as a gallery of tiles.", de = "Eigene Bilder als Galerie aus Kacheln ansehen." }
+
+# The own contract of the program: it has no own types, so it provides none.
+[contract]
+version = "0.1"
+id = "0x7878a5709d57f588"
+provides = []
+
+[ci]
+release = "7c8d7706bd8bc5cdbc2d47cfa91c2b1fb4bf8153"
+
+# The pictures: module picture (repo fs-module-picture, on main since 22.12.2026 as a sheet beside the old crates). Slice G1 reads the list only.
+# Sample data: the module ships a sample set as data (`picture.sample`); defined once there, never copied here.
+[[module]]
+name = "picture"
+kind = "standard"
+version = "0.0.2"
+
+[[type]]
+name = "Picture"
+module = "picture"
+
+[[frontend]]
+standard = "galleries-tiles"
+layout = "forms/G1-tiles.toml"
+covers = "all"

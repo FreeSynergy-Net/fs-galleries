@@ -1,0 +1,4 @@
+# Wörter des Galerieprogramms (Unicode MessageFormat 2), ein Eintrag je Schlüssel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
+galleries-title = FreeSynergy Galerien
+galleries-empty-title = Noch keine Bilder
+galleries-empty-text = Ein Bild, das du machst oder bekommst, erscheint hier.
