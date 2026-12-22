@@ -15,3 +15,4 @@ The program is a description over `fs-module-picture` (rule 12): no code here, e
 - [ ] The program icon goes into the icon set by freedesktop name, never into this repo
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 3D kind `Model` (cut ideas/CUT-galleries-3d-viewer.md, advisor 4 answers 22.12.): a kind sheet, `Model extends MediaObject` (released, fs-types), served by the host; its OWN module repo (leaning `fs-module-model`, name from c7's family words, ask c7/Strategy first), created only when its first sheet exists. The `scene` block (C14) builds the `scene.model` node from the content reference; the engine loads it through content(); the runner binary `fs-scene-runner` is C8's (waits for the E3 transport contract); then the second frontend `galleries-3d` here
