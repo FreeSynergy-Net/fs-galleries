@@ -17,3 +17,8 @@ The program is a description over `fs-module-picture` (rule 12): no code here, e
 Prepared with the help of an AI assistant (Claude).
 - [ ] 3D kind `Model` (cut ideas/CUT-galleries-3d-viewer.md, advisor 4 answers 22.12.): a kind sheet, `Model extends MediaObject` (released, fs-types), served by the host; its OWN module repo (leaning `fs-module-model`, name from c7's family words, ask c7/Strategy first), created only when its first sheet exists. The `scene` block (C14) builds the `scene.model` node from the content reference; the engine loads it through content(); the runner binary `fs-scene-runner` is C8's (waits for the E3 transport contract); then the second frontend `galleries-3d` here
 - [ ] 22.12. fs-module-model (own repo, first sheet `Model`; then the kind `Character` = Model + facet `rigged@1` + a repertoire of move NAMES with fallbacks through the data repo `fs-data-moves`; plan ideas/CUT-3d-games-and-makers.md, slice G2); waits for the sealed runner release and the Model sheet; the Character facets `rigged@1`/`spatial-places@1` names are checked by c7
+
+## Cards from the old central list (audit 23.12.2026; triage by the owner)
+
+### Later / parked (9)
+- [ ] Build the 3D viewer as the second 3D program after fs-figures, named fs-galleries if it shows 2D and 3D too; collect the reference dossiers first.
