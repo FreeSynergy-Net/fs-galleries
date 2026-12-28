@@ -22,3 +22,7 @@ Prepared with the help of an AI assistant (Claude).
 
 ### Later / parked (9)
 - [ ] Build the 3D viewer as the second 3D program after fs-figures, named fs-galleries if it shows 2D and 3D too; collect the reference dossiers first.
+
+## Products and the one look of a thing (VG-3, 28.12.2026)
+- [ ] Gallery of products: the kinds `Product` and `ProductGroup` (module resources, sheet `sheet/commands.toml`, branch of fs-module-resource) give a gallery a thing with one look in two forms: 2D picture and 3D model. A gallery tile asks the object `show(&Surroundings)` of `fs-types` `Depiction` (axis `Medium`: `picture-2d`, `model-3d`); a missing form answers `Shown::missing()`, drawn as a placeholder, never a picture turned into a model. Waits for the `depiction` field on the sheet (card in fs-module-resource) and the tiles form for kind Product (owner: that module).
+- [ ] A group page shows its members (a Product with a `group` reference), each with its own GTIN; variants of one thing (language, form) are never members and never get a GTIN (CUT variants and galleries, D4).
