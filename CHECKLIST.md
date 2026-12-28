@@ -22,3 +22,6 @@ Prepared with the help of an AI assistant (Claude).
 
 ### Later / parked (9)
 - [ ] Build the 3D viewer as the second 3D program after fs-figures, named fs-galleries if it shows 2D and 3D too; collect the reference dossiers first.
+- [ ] 28.12. VG-4 (cut ideas/CUT-variants-and-galleries.md): the program shows ONE object as a 2D gallery (block `gallery`) or a 3D room (block `room`), both views over the same objects; switching is a view switch inside this frontend, never a second program for the same data; a missing picture or model is shown as a placeholder with its text, a fallback is marked. The blocks live in fs-core-component (cards VG-4a to VG-4d there); this program only names them in its description once they are released.
+- [ ] 28.12. The 3D room uses the wrapped Bevy component of the card above: its first slice shows one model (glTF 2.0, `model/gltf-binary`) from the sample data with orbit and zoom, extension points for later kinds; no fork, wrapper only.
+
