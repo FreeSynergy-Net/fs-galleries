@@ -10,7 +10,7 @@ The program is a description over `fs-module-picture` (rule 12): no code here, e
 - [ ] 3D: the viewer COMES FROM BEVY, wrapped as a component with extension points, never forked (CLAUDE.md 10); watch the wgpu line of Bevy against our Blinc UI; decide the component first, then a second frontend of this program for 3D and other kinds (user decision 21.12.2026)
 - [ ] Other kinds beside pictures (drawings, textures, models): the module of each kind declares its `tiles` form; this program lists what the catalog offers
 - [ ] The `[[message]]` rows at the end of the forms file copy texts/*.mf2 so the window shows words, not keys; delete them when the host reads the text objects of `texts/` (owner: forms)
-- [ ] The program opens as the command `fs-galleries` (the starter starts `fs-forms-run` with this blueprint)
+- [ ] The program opens as the command `fs-galleries` (the starter reads `program.toml`)
 - [ ] The program icon goes into the icon set by freedesktop name, never into this repo
 
 Prepared with the help of an AI assistant (Claude).
@@ -21,3 +21,4 @@ Prepared with the help of an AI assistant (Claude).
 
 ### Later / parked (9)
 - [ ] Build the 3D viewer as the second 3D program after fs-figures, named fs-galleries if it shows 2D and 3D too; collect the reference dossiers first.
+- [ ] 01.01. Packaging/release: no release workflow and no windows gate now (the generated ones read the removed scaffold or ran the retired blueprint check): a release workflow comes with `fs-ci package` (the spec check wants program.toml as a plain file with the package's name and version); no tag before it exists. The legal-path gate for Windows comes with the data mode of the shared check.
