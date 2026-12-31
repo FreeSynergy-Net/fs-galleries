@@ -1,12 +1,10 @@
 # forms description of the frontend "galleries-tiles": the pictures of the module picture as a gallery of tiles (2D).
-# IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 23.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-paint/forms/P1-gallery.toml.
+# Frontend file (header fsf/1, read by fs-format-fsf). Description only, no code. Written 23.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-paint/forms/P1-gallery.toml.
 # Commands are the keys of the module picture. Words are text objects in texts/ (en, de). Icon names never as files.
 # UNVERIFIED against the real host (run with `fs-starter --description . --sample-data --picture FILE.png`): the form `tiles` is not declared by the module picture yet (it declares rows and single-record): card in CHECKLIST.md.
-schema = 4
-kind = "frontend"
-id = "galleries-tiles"
+format = "fsf/1"
+name = "galleries-tiles"
 extends = "net.freesynergy.Galleries"
-exec = "fs-forms-run"
 title = "galleries-title"
 style = "default"
 
